@@ -1,0 +1,300 @@
+{
+  "services": [
+    [
+      "Website Refresh & Redesign",
+      150,
+      "Give your existing website a fresh, contemporary look without losing the identity you have built."
+    ],
+    [
+      "New Website Design",
+      299,
+      "Build a clear, responsive online home for your business, with a scope tailored to your goals."
+    ],
+    [
+      "Logo Design & Refresh",
+      49,
+      "Modernise your visual identity with a distinctive mark that works across digital channels."
+    ],
+    [
+      "Branding & Visual Identity",
+      199,
+      "Bring your colours, typography and visual language together into a consistent identity."
+    ],
+    [
+      "Website Content Writing",
+      45,
+      "Communicate your services with clear, approachable Australian English."
+    ],
+    [
+      "Blog & Article Writing",
+      49,
+      "Share useful, relevant articles that answer your customers’ questions."
+    ],
+    [
+      "Search Engine Optimisation",
+      99,
+      "Improve the foundations of discoverability with descriptive titles, headings and internal links."
+    ],
+    [
+      "Website Maintenance & Management",
+      39,
+      "Keep your website current with agreed monthly updates and checks."
+    ],
+    [
+      "Website Integrations & Technical Assistance",
+      49,
+      "Connect enquiry forms, booking tools and other compatible services."
+    ]
+  ],
+  "packages": [
+    [
+      "The Website Refresh",
+      150,
+      [
+        "Homepage visual refresh",
+        "Existing logo modernisation",
+        "Updated colours and typography",
+        "Improved mobile presentation",
+        "Minor content improvements",
+        "Private website preview",
+        "One revision round"
+      ]
+    ],
+    [
+      "The Business Makeover",
+      299,
+      [
+        "Up to five standard pages",
+        "Logo redesign",
+        "Content improvements",
+        "Mobile and desktop optimisation",
+        "Improved calls to action",
+        "Basic on-page SEO",
+        "Contact form integration",
+        "Two revision rounds"
+      ]
+    ],
+    [
+      "The Business Relaunch",
+      499,
+      [
+        "Up to eight standard pages",
+        "New logo and visual branding",
+        "Website content rewriting",
+        "Basic on-page SEO",
+        "Two blog articles",
+        "Social media integration",
+        "Booking or enquiry integration",
+        "Compatible deployment",
+        "Three revision rounds"
+      ]
+    ]
+  ],
+  "extras": [
+    [
+      "Logo refresh",
+      49
+    ],
+    [
+      "New logo design",
+      89
+    ],
+    [
+      "Visual branding package",
+      199
+    ],
+    [
+      "Additional website page",
+      49
+    ],
+    [
+      "Content rewriting per page",
+      45
+    ],
+    [
+      "About Us page",
+      59
+    ],
+    [
+      "Professional biography",
+      49
+    ],
+    [
+      "Blog article up to 500 words",
+      49
+    ],
+    [
+      "Blog article up to 1,000 words",
+      89
+    ],
+    [
+      "Four blog articles",
+      169
+    ],
+    [
+      "Mobile optimisation",
+      99
+    ],
+    [
+      "Basic SEO",
+      99
+    ],
+    [
+      "Detailed website audit",
+      49
+    ],
+    [
+      "Contact form integration",
+      49
+    ],
+    [
+      "Appointment booking integration",
+      69
+    ],
+    [
+      "Live chat integration",
+      79
+    ],
+    [
+      "Google Business Profile setup",
+      79
+    ],
+    [
+      "Google Analytics setup",
+      59
+    ],
+    [
+      "Social media branding",
+      69
+    ],
+    [
+      "Digital business card",
+      39
+    ],
+    [
+      "Email signature design",
+      29
+    ],
+    [
+      "Domain configuration",
+      69
+    ],
+    [
+      "Website migration",
+      149
+    ],
+    [
+      "E-commerce website",
+      599
+    ],
+    [
+      "General website assistance per hour",
+      60
+    ]
+  ],
+  "monthly": [
+    [
+      "Essential Care",
+      39,
+      "30 minutes of updates and basic checks"
+    ],
+    [
+      "Business Care",
+      79,
+      "One hour of updates, one blog article and link checks"
+    ],
+    [
+      "Business Growth",
+      149,
+      "Two hours of updates, two articles and basic SEO review"
+    ],
+    [
+      "Premium Management",
+      249,
+      "Three hours of updates, four articles and priority assistance"
+    ]
+  ],
+  "faq": [
+    [
+      "How much does a website refresh cost?",
+      "Our homepage and logo refresh starts at $150 AUD."
+    ],
+    [
+      "Can you refresh my existing website?",
+      "Yes, subject to platform compatibility and agreed scope."
+    ],
+    [
+      "Will my current website remain online?",
+      "Your existing site remains unchanged during the preview stage."
+    ],
+    [
+      "Do I need to provide website login details?",
+      "Not for an initial review. Secure access may be needed for publishing."
+    ],
+    [
+      "Can I preview my website before publishing?",
+      "Yes, you can review a separate preview before approval."
+    ],
+    [
+      "How long will my project take?",
+      "We agree a timeframe after reviewing your requirements."
+    ],
+    [
+      "Can I keep my existing domain?",
+      "Usually, subject to access and configuration."
+    ],
+    [
+      "Can you redesign my existing logo?",
+      "Yes, with your permission and any required rights."
+    ],
+    [
+      "Can you write my website content?",
+      "Yes, using information you approve."
+    ],
+    [
+      "Do you offer ongoing support?",
+      "Yes, monthly care packages are available."
+    ],
+    [
+      "Who owns the completed website?",
+      "Ownership and third-party licences are specified in your service agreement."
+    ],
+    [
+      "Are hosting and domain fees included?",
+      "No, unless expressly agreed."
+    ],
+    [
+      "What if my existing website platform is incompatible?",
+      "We discuss alternatives and provide a separate quote."
+    ],
+    [
+      "How many revisions are included?",
+      "One, two or three rounds depending on the package."
+    ],
+    [
+      "How do payments work?",
+      "Payment milestones are agreed in writing before work begins."
+    ]
+  ],
+  "industries": [
+    "Legal practices",
+    "NDIS service providers",
+    "Aged care providers",
+    "Allied health professionals",
+    "Cleaning and housekeeping businesses",
+    "Trades and home services",
+    "Retail and hospitality",
+    "Consultants and sole traders",
+    "Charities and community organisations"
+  ],
+  "titles": [
+    "Ten Signs Your Website Needs a Refresh",
+    "Why Your Website Is Your Most Important First Impression",
+    "Website Refresh vs Complete Website Redesign",
+    "Why Mobile-Friendly Websites Matter",
+    "How a Modern Logo Can Transform Your Business",
+    "Why Every Small Business Should Have a Blog",
+    "Affordable Ways to Improve Your Website’s SEO",
+    "What Makes a Great Small Business Website?"
+  ]
+}
