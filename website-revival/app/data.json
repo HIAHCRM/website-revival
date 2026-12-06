@@ -3,90 +3,43 @@
     [
       "Website Refresh & Redesign",
       150,
-      "Give your existing website a fresh, contemporary look without losing the identity you have built."
+      "One complete website and branding refresh, with two weeks of follow-up support."
     ],
     [
       "New Website Design",
-      299,
-      "Build a clear, responsive online home for your business, with a scope tailored to your goals."
+      "quote",
+      "A new website built from scratch, tailored to your business."
     ],
     [
-      "Logo Design & Refresh",
-      49,
-      "Modernise your visual identity with a distinctive mark that works across digital channels."
-    ],
-    [
-      "Branding & Visual Identity",
-      199,
-      "Bring your colours, typography and visual language together into a consistent identity."
-    ],
-    [
-      "Website Content Writing",
-      45,
-      "Communicate your services with clear, approachable Australian English."
-    ],
-    [
-      "Blog & Article Writing",
-      49,
-      "Share useful, relevant articles that answer your customers’ questions."
-    ],
-    [
-      "Search Engine Optimisation",
-      99,
-      "Improve the foundations of discoverability with descriptive titles, headings and internal links."
-    ],
-    [
-      "Website Maintenance & Management",
-      39,
-      "Keep your website current with agreed monthly updates and checks."
-    ],
-    [
-      "Website Integrations & Technical Assistance",
-      49,
-      "Connect enquiry forms, booking tools and other compatible services."
+      "Annual Website Care",
+      "quote",
+      "Yearly subscription for maintenance, content updates, announcements and blogs."
     ]
   ],
   "packages": [
     [
-      "The Website Refresh",
+      "Complete Website Revival",
       150,
       [
-        "Homepage visual refresh",
-        "Existing logo modernisation",
+        "Complete refresh of up to eight standard pages",
+        "Logo refresh or redesign",
+        "Three revision rounds",
         "Updated colours and typography",
         "Improved mobile presentation",
-        "Minor content improvements",
         "Private website preview",
-        "One revision round"
-      ]
-    ],
-    [
-      "The Business Makeover",
-      299,
-      [
-        "Up to five standard pages",
         "Logo redesign",
         "Content improvements",
         "Mobile and desktop optimisation",
         "Improved calls to action",
         "Basic on-page SEO",
         "Contact form integration",
-        "Two revision rounds"
-      ]
-    ],
-    [
-      "The Business Relaunch",
-      499,
-      [
-        "Up to eight standard pages",
         "New logo and visual branding",
         "Website content rewriting",
-        "Basic on-page SEO",
         "Two blog articles",
         "Social media integration",
         "Booking or enquiry integration",
         "Compatible deployment",
-        "Three revision rounds"
+        "Two weeks of complimentary follow-up support"
       ]
     ]
   ],
@@ -217,7 +170,7 @@
   "faq": [
     [
       "How much does a website refresh cost?",
-      "Our homepage and logo refresh starts at $150 AUD."
+      "Our complete website refresh is $150 AUD, including the listed features and two weeks of follow-up."
     ],
     [
       "Can you refresh my existing website?",
@@ -253,7 +206,7 @@
     ],
     [
       "Do you offer ongoing support?",
-      "Yes, monthly care packages are available."
+      "Two weeks of follow-up are included. Eligible customers receive 14 months total. Annual care subscriptions are quoted separately."
     ],
     [
       "Who owns the completed website?",
@@ -269,11 +222,19 @@
     ],
     [
       "How many revisions are included?",
-      "One, two or three rounds depending on the package."
+      "Three revision rounds are included in the refresh."
     ],
     [
       "How do payments work?",
       "Payment milestones are agreed in writing before work begins."
+    ],
+    [
+      "How can I receive 14 months of follow-up?",
+      "Consent to showcasing your before-and-after homepage in our portfolio, or provide an honest review where incentives are permitted and disclosed. Any rating qualifies. Follow-up covers the delivered work, not ongoing new content or maintenance."
+    ],
+    [
+      "Can you build a website from scratch?",
+      "Yes. Request a personalised quote for design, development and launch."
     ]
   ],
   "industries": [
