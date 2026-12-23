@@ -48,5 +48,5 @@ body{font-family:"DM Sans",Arial,sans-serif}h1,h2,h3,.brand{font-family:"Plus Ja
 
 .project-form{display:grid;gap:20px;max-width:950px;margin:28px auto}.project-form h2{font-size:clamp(24px,3vw,34px)}.project-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 20px}.project-form textarea{resize:vertical;min-height:90px}.project-form label{margin:16px 0}.project-form input,.project-form textarea{margin-top:6px}.project-form input[type=checkbox]{margin-top:0}.project-form button:disabled{opacity:.6;cursor:wait}.project-form [role=status]{margin-top:12px}.project-form .muted a{text-decoration:underline}@media(max-width:600px){.project-fields{grid-template-columns:1fr}.project-form .tile{padding:20px}}
 
-/* Four services: two by two */
-@media(min-width:601px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+/* Services: two columns, an odd last tile spans the row */
+@media(min-width:601px){.services-grid{grid-template-columns:repeat(2,1fr)}.services-grid>:last-child:nth-child(odd){grid-column:1/-1}}
