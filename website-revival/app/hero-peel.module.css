@@ -1,0 +1,17 @@
+.hero{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,3vw,56px);padding-top:28px;padding-bottom:44px;overflow:hidden}
+.hero h1{font-size:clamp(42px,5vw,80px)}
+.figure{margin:0;order:-1;min-width:0}
+.hero :global(.btn.secondary){color:#fff}
+/* The stage is the window plus the space the resting curl and flowers need.
+   The canvas is larger again, so the curl is never cut off while dragging. */
+.stage{position:relative;aspect-ratio:1136/1030;margin-left:-4%}
+.still,.handle{position:absolute;left:8.803%;top:16.019%;width:88.028%;height:73.786%}
+.canvas{position:absolute;left:-2.641%;top:-16.019%;width:110.915%;max-width:none;height:120.388%;opacity:0;pointer-events:none}
+.canvas[data-ready]{opacity:1}
+.stage:has(.canvas[data-ready]) .still{visibility:hidden}
+.handle{touch-action:pan-y;cursor:grab;user-select:none}
+.handle:active{cursor:grabbing}
+.slider{position:absolute;left:30%;bottom:2%;width:40%;padding:0;opacity:0;pointer-events:none;accent-color:#b8f58a}
+.slider:focus-visible{opacity:1}
+.caption{color:#c8d8ce;font-size:13px;text-align:center;margin-top:4px}
+@media(max-width:950px){.hero{grid-template-columns:minmax(0,1fr);padding-top:40px}.figure{order:0;width:100%;max-width:720px;margin:auto}}
