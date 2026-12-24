@@ -3,10 +3,14 @@
     "title": "Professional Content Creation",
     "from": "From $19",
     "summary": "Blogs, newsletters, email campaigns, product descriptions, profiles, FAQs and case studies.",
-    "existing": ["Content Creation", "Regular Blogs"],
+    "existing": [
+      {"title": "Regular Blogs", "short": "Regular blogs", "from": "$69/month"},
+      {"title": "Content Creation", "short": "Content creation", "from": "From $69/month"}
+    ],
     "items": [
       {
         "title": "SEO Optimised Product & Service Descriptions",
+        "short": "SEO product descriptions",
         "from": "From $19",
         "summary": "Engaging, search engine optimised descriptions that highlight your key selling points.",
         "prices": [["Per description", "From $19"], ["10 descriptions", "$159"]],
@@ -14,6 +18,7 @@
       },
       {
         "title": "Regular Newsletters",
+        "short": "Regular newsletters",
         "from": "From $59",
         "summary": "Professionally written and designed email newsletters, from content through to distribution.",
         "prices": [["Per newsletter", "From $59"], ["2 newsletters per month", "$99"], ["4 newsletters per month", "$179"]],
@@ -22,6 +27,7 @@
       },
       {
         "title": "Special Announcement Mass Email Content & Deployment",
+        "short": "Announcement emails",
         "from": "From $79",
         "summary": "A professionally written and designed email campaign for your important announcements.",
         "prices": [["Per campaign", "From $79"]],
@@ -30,6 +36,7 @@
       },
       {
         "title": "Website Content Proofreading & Rewriting",
+        "short": "Proofreading & rewriting",
         "from": "From $29",
         "summary": "A professional refresh of your existing website content, page by page.",
         "prices": [["Per page", "From $29"], ["5 pages", "$129"]],
@@ -37,6 +44,7 @@
       },
       {
         "title": "Frequently Asked Questions (FAQs)",
+        "short": "FAQ writing",
         "from": "From $39",
         "summary": "Easy-to-understand questions and answers tailored to your products and services.",
         "prices": [["Up to 10 questions", "$39"], ["Up to 20 questions", "$69"]],
@@ -44,6 +52,7 @@
       },
       {
         "title": "Customer Case Studies",
+        "short": "Customer case studies",
         "from": "From $89",
         "summary": "Professionally written stories that showcase your achievements and expertise.",
         "prices": [["Per case study", "From $89"]],
@@ -58,6 +67,7 @@
     "items": [
       {
         "title": "Customer Review Management & Acquisition",
+        "short": "Review management",
         "from": "From $79/month",
         "summary": "We contact your customers on your behalf and encourage honest reviews on Google, Facebook or another nominated platform.",
         "prices": [["Essential: up to 10 customers contacted monthly", "$79/month"], ["Professional: up to 25 customers contacted monthly", "$149/month"], ["Premium: up to 50 customers contacted monthly", "$249/month"]],
@@ -74,6 +84,7 @@
     "items": [
       {
         "title": "Business Card Design",
+        "short": "Business card design",
         "from": "From $29",
         "summary": "Clean, memorable business cards, supplied as high-resolution, print-ready files.",
         "prices": [["Single-sided", "$29"], ["Double-sided", "$49"]],
@@ -83,6 +94,7 @@
       },
       {
         "title": "Professional Email Signature Design",
+        "short": "Email signature design",
         "from": "From $29",
         "summary": "A custom-designed signature that gives every email a professional, consistent appearance.",
         "prices": [["Per signature", "$29"], ["Up to 5 staff signatures", "$99"]],
@@ -90,6 +102,7 @@
       },
       {
         "title": "Monthly Promotional Graphic Package",
+        "short": "Monthly graphic packages",
         "from": "From $59/month",
         "summary": "Regularly designed promotional graphics tailored to your brand, products and services.",
         "prices": [["Essentials: 3 promotional graphics", "$59/month"], ["Professional: 6 promotional graphics", "$99/month"], ["Premium: 12 promotional graphics", "$179/month"], ["Business Plus: 20 promotional graphics", "$269/month"]],
@@ -104,6 +117,7 @@
     "items": [
       {
         "title": "Professional Google Business Profile Setup & Optimisation",
+        "short": "Google Business Profile",
         "from": "From $59",
         "summary": "Make your business easier to discover on Google Search and Google Maps.",
         "prices": [["New profile", "$79"], ["Existing profile optimisation", "$59"], ["Ongoing management", "$49/month"]],
@@ -112,6 +126,7 @@
       },
       {
         "title": "Facebook or Social Media Page Build",
+        "short": "Social media page build",
         "from": "From $79",
         "summary": "A complete, professional business page, whether you're starting from scratch or refreshing an existing page.",
         "prices": [["1 platform", "$79"], ["2 platforms", "$139"], ["3 platforms", "$189"]],
