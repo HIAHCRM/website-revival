@@ -69,3 +69,5 @@ body{font-family:"DM Sans",Arial,sans-serif}h1,h2,h3,.brand{font-family:"Plus Ja
 .service-lists li a{display:flex;justify-content:space-between;gap:16px;padding:11px 0}
 .service-lists li b{color:#438040;font-size:14px;white-space:nowrap}
 @media(min-width:800px){.service-lists{grid-template-columns:1fr 1fr;grid-template-rows:auto auto 1fr}.service-lists .tile:first-child{grid-row:span 3}}
+.home-link{display:inline-flex;align-items:center;gap:8px;background:#e4f5d8;border-radius:8px;padding:11px 16px;font-size:15px;font-weight:700}
+.home-link:first-child{margin-bottom:28px}
