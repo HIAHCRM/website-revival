@@ -1,0 +1,124 @@
+[
+  {
+    "title": "Professional Content Creation",
+    "from": "From $19",
+    "summary": "Blogs, newsletters, email campaigns, product descriptions, profiles, FAQs and case studies.",
+    "existing": ["Content Creation", "Regular Blogs"],
+    "items": [
+      {
+        "title": "SEO Optimised Product & Service Descriptions",
+        "from": "From $19",
+        "summary": "Engaging, search engine optimised descriptions that highlight your key selling points.",
+        "prices": [["Per description", "From $19"], ["10 descriptions", "$159"]],
+        "copy": ["Bring your products and services to life with professionally written, engaging and search engine optimised descriptions. We highlight your key selling points, incorporate relevant keywords naturally and create compelling content designed to attract potential customers and encourage enquiries and sales."]
+      },
+      {
+        "title": "Regular Newsletters",
+        "from": "From $59",
+        "summary": "Professionally written and designed email newsletters, from content through to distribution.",
+        "prices": [["Per newsletter", "From $59"], ["2 newsletters per month", "$99"], ["4 newsletters per month", "$179"]],
+        "copy": ["Keep your customers informed, engaged and connected with your business through professionally written and designed email newsletters. From business updates and special offers to industry news and helpful information, we take care of content creation, layout and distribution following your approval."],
+        "note": "Email distribution platform fees are separate. Mass email distribution must comply with applicable Australian privacy and spam requirements."
+      },
+      {
+        "title": "Special Announcement Mass Email Content & Deployment",
+        "from": "From $79",
+        "summary": "A professionally written and designed email campaign for your important announcements.",
+        "prices": [["Per campaign", "From $79"]],
+        "copy": ["Make important announcements stand out with a professionally written and designed mass email campaign. Ideal for special promotions, business announcements, new products, service launches, events and important customer updates.", "We prepare your content, design your email, submit it for your approval and distribute it to your authorised mailing list."],
+        "note": "Email distribution platform fees are separate. Mass email distribution must comply with applicable Australian privacy and spam requirements."
+      },
+      {
+        "title": "Website Content Proofreading & Rewriting",
+        "from": "From $29",
+        "summary": "A professional refresh of your existing website content, page by page.",
+        "prices": [["Per page", "From $29"], ["5 pages", "$129"]],
+        "copy": ["Give your existing website content a professional refresh. We review spelling, grammar, readability, consistency and overall presentation, rewriting content where necessary to ensure your business communicates clearly, confidently and professionally."]
+      },
+      {
+        "title": "Frequently Asked Questions (FAQs)",
+        "from": "From $39",
+        "summary": "Easy-to-understand questions and answers tailored to your products and services.",
+        "prices": [["Up to 10 questions", "$39"], ["Up to 20 questions", "$69"]],
+        "copy": ["Help potential customers find the answers they need without having to contact your business directly. We develop professionally written, easy-to-understand questions and answers tailored to your products, services and common customer enquiries."]
+      },
+      {
+        "title": "Customer Case Studies",
+        "from": "From $89",
+        "summary": "Professionally written stories that showcase your achievements and expertise.",
+        "prices": [["Per case study", "From $89"]],
+        "copy": ["Showcase your business's achievements through professionally written customer case studies. We highlight the customer's original requirements, your approach, the solutions provided and the outcomes achieved, helping demonstrate your expertise and build trust with prospective customers."]
+      }
+    ]
+  },
+  {
+    "title": "Customer Reputation Management",
+    "from": "From $79/month",
+    "summary": "Proactive, professional customer engagement that encourages genuine, honest reviews.",
+    "items": [
+      {
+        "title": "Customer Review Management & Acquisition",
+        "from": "From $79/month",
+        "summary": "We contact your customers on your behalf and encourage honest reviews on Google, Facebook or another nominated platform.",
+        "prices": [["Essential: up to 10 customers contacted monthly", "$79/month"], ["Professional: up to 25 customers contacted monthly", "$149/month"], ["Premium: up to 50 customers contacted monthly", "$249/month"]],
+        "copy": ["Build your online reputation through proactive, professional customer engagement. We contact your customers on behalf of your business, encouraging them to share genuine feedback and leave an honest review on Google, Facebook or another nominated review platform."],
+        "includes": ["Personalised telephone calls, emails or SMS messages to customers", "Professionally written review requests", "Direct links to your nominated review platforms", "Respectful follow-up communications", "Monitoring of new customer reviews", "Drafting professional responses for your approval", "Monthly activity and results reporting"],
+        "note": "All review requests are conducted professionally and respectfully. We encourage genuine, unbiased reviews and never purchase, fabricate or guarantee positive reviews. Customer contact must comply with applicable Australian privacy, spam and telemarketing requirements."
+      }
+    ]
+  },
+  {
+    "title": "Professional Business Design",
+    "from": "From $29",
+    "summary": "Business cards, email signatures and promotional graphics that reflect your brand and business identity.",
+    "items": [
+      {
+        "title": "Business Card Design",
+        "from": "From $29",
+        "summary": "Clean, memorable business cards, supplied as high-resolution, print-ready files.",
+        "prices": [["Single-sided", "$29"], ["Double-sided", "$49"]],
+        "copy": ["Make a lasting first impression with professionally designed business cards that reflect your brand and business identity. We create clean, memorable and visually appealing designs incorporating your logo, contact details, brand colours and relevant information."],
+        "includes": ["Two design concepts", "Two rounds of revisions", "High-resolution, print-ready digital files"],
+        "note": "Printing is available separately through your preferred printing provider."
+      },
+      {
+        "title": "Professional Email Signature Design",
+        "from": "From $29",
+        "summary": "A custom-designed signature that gives every email a professional, consistent appearance.",
+        "prices": [["Per signature", "$29"], ["Up to 5 staff signatures", "$99"]],
+        "copy": ["Give every email you send a professional and consistent appearance with a custom-designed business email signature.", "Your signature can incorporate your business logo, staff name, position, contact information, website links, social media links and relevant business disclaimers. We also provide installation instructions for your supported email platform."]
+      },
+      {
+        "title": "Monthly Promotional Graphic Package",
+        "from": "From $59/month",
+        "summary": "Regularly designed promotional graphics tailored to your brand, products and services.",
+        "prices": [["Essentials: 3 promotional graphics", "$59/month"], ["Professional: 6 promotional graphics", "$99/month"], ["Premium: 12 promotional graphics", "$179/month"], ["Business Plus: 20 promotional graphics", "$269/month"]],
+        "copy": ["Keep your business looking fresh, professional and engaging with regularly designed promotional graphics tailored to your brand, products and services.", "Ideal for social media, website banners, email newsletters, special announcements, seasonal promotions and advertising campaigns.", "All graphics are individually designed to reflect your business identity, brand colours and promotional requirements. Designs are submitted for your approval and supplied in suitable digital formats."]
+      }
+    ]
+  },
+  {
+    "title": "Social Media & Google Services",
+    "from": "From $59",
+    "summary": "Business profiles and pages for Google, Facebook, Instagram and LinkedIn.",
+    "items": [
+      {
+        "title": "Professional Google Business Profile Setup & Optimisation",
+        "from": "From $59",
+        "summary": "Make your business easier to discover on Google Search and Google Maps.",
+        "prices": [["New profile", "$79"], ["Existing profile optimisation", "$59"], ["Ongoing management", "$49/month"]],
+        "copy": ["Make your business easier to discover on Google Search and Google Maps with a professionally established and optimised Google Business Profile (formerly Google My Business).", "We help your business establish a credible online presence, improve local search visibility and make it easier for potential customers to find and contact you."],
+        "includes": ["Google Business Profile setup and verification assistance", "Professionally written, SEO-optimised business description", "Business categories and service listings", "Business hours, contact details and website links", "Uploading business logos, photographs and promotional graphics", "Customer review link and QR code creation", "Ongoing profile updates and promotional posts with monthly management"]
+      },
+      {
+        "title": "Facebook or Social Media Page Build",
+        "from": "From $79",
+        "summary": "A complete, professional business page, whether you're starting from scratch or refreshing an existing page.",
+        "prices": [["1 platform", "$79"], ["2 platforms", "$139"], ["3 platforms", "$189"]],
+        "copy": ["Establish a professional and trustworthy social media presence with a complete business page setup. Whether you're starting from scratch or refreshing an existing page, we ensure your business is presented consistently and professionally."],
+        "includes": ["Account or page setup assistance", "Profile graphics", "Cover graphics where supported", "Professionally written business biography", "Contact details and website links", "Relevant business categories", "Call-to-action configuration", "An introductory welcome post"],
+        "note": "Available for Facebook, Instagram and LinkedIn, subject to platform requirements. Advertising expenditure is separate."
+      }
+    ]
+  }
+]
