@@ -1,0 +1,136 @@
+import Link from 'next/link';
+import data from './data.json';
+import groups from './catalog.json';
+
+export type CatalogItem = {
+  title: string;
+  from: string;
+  summary: string;
+  prices: string[][];
+  copy: string[];
+  includes?: string[];
+  note?: string;
+};
+type CatalogGroup = {title: string; from: string; summary: string; existing?: string[]; items: CatalogItem[]};
+
+export const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+export const catalog: CatalogGroup[] = groups;
+export const catalogItems = catalog.flatMap(g => g.items);
+export const findCatalogItem = (k?: string | null) => catalogItems.find(i => slug(i.title) === k);
+
+const priceLabel = (p: unknown) => (typeof p === 'number' ? '$' + p : p === 'quote' ? 'Request a quote' : String(p));
+const core = data.services.map(([title, price, summary]) => ({
+  title: String(title),
+  from: priceLabel(price),
+  summary: String(summary),
+}));
+const grouped = catalog.flatMap(g => g.existing ?? []);
+const websites = core.filter(s => !grouped.includes(s.title));
+const groupTiles = (g: CatalogGroup) => [...core.filter(s => g.existing?.includes(s.title)), ...g.items];
+
+function Tile({href, from, title, summary, cta}: {href: string; from: string; title: string; summary: string; cta: string}) {
+  return (
+    <Link className="tile" href={href}>
+      <span className="eyebrow">{from}</span>
+      <h3>{title}</h3>
+      <p>{summary}</p>
+      <b>{cta} ↗</b>
+    </Link>
+  );
+}
+
+/** Home page: the website services, then one tile per service group. */
+export function Services() {
+  return (
+    <>
+      <div className="grid">
+        {websites.map(s => <Tile key={s.title} {...s} href={'/services/' + slug(s.title)} cta="Explore service" />)}
+      </div>
+      <h3 className="more-services">More ways to grow your business</h3>
+      <div className="grid services-grid">
+        {catalog.map(g => (
+          <Tile key={g.title} from={g.from} title={g.title} summary={g.summary} href={'/services#' + slug(g.title)} cta="See services" />
+        ))}
+      </div>
+    </>
+  );
+}
+
+/** Services page: every service, under its group. */
+export function AllServices() {
+  const sections = [
+    {title: 'Websites', summary: 'Refresh what you have, start from scratch, or have your website looked after.', tiles: websites},
+    ...catalog.map(g => ({title: g.title, summary: g.summary, tiles: groupTiles(g)})),
+  ];
+  return (
+    <>
+      <nav className="service-jump" aria-label="Service categories">
+        {sections.map(s => <a key={s.title} href={'#' + slug(s.title)}>{s.title}</a>)}
+      </nav>
+      {sections.map((s, i) => (
+        <section className="service-group" id={slug(s.title)} key={s.title}>
+          <h2>{s.title}</h2>
+          <p>{s.summary}</p>
+          <div className={i ? 'grid services-grid' : 'grid'}>
+            {s.tiles.map(t => (
+              <Tile key={t.title} from={t.from} title={t.title} summary={t.summary} href={'/services/' + slug(t.title)} cta="Explore service" />
+            ))}
+          </div>
+        </section>
+      ))}
+    </>
+  );
+}
+
+export function PriceList() {
+  return (
+    <div className="service-detail">
+      <p className="eyebrow">Complete pricing summary</p>
+      <h2>Professional services. Affordable prices.</h2>
+      <p>No unnecessary agency fees. Choose a service for the full details.</p>
+      {catalog.map(g => (
+        <div className="tile price-group" key={g.title}>
+          <h3>{g.title}</h3>
+          <table>
+            <tbody>
+              {groupTiles(g).map(s => (
+                <tr key={s.title}>
+                  <td><Link href={'/services/' + slug(s.title)}>{s.title}</Link></td>
+                  <td>{s.from}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+export function CatalogDetail({item}: {item: CatalogItem}) {
+  return (
+    <>
+      {item.copy.map(p => <p className="article" key={p}>{p}</p>)}
+      <div className="detail-grid">
+        {item.prices.map(([label, price]) => (
+          <div className="tile" key={label}>
+            <h3>{price.replace('/month', '')}{price.endsWith('/month') && <small> per month</small>}</h3>
+            <p>{label}</p>
+          </div>
+        ))}
+      </div>
+      {item.includes && (
+        <div className="tile">
+          <h3>What&apos;s included</h3>
+          <ul className="includes">{item.includes.map(x => <li key={x}>{x}</li>)}</ul>
+        </div>
+      )}
+      <div className="tile detail-quote">
+        <h3>Ready to get started?</h3>
+        <p>Tell us what you need and we will be in touch. All prices are in Australian dollars, and third-party charges are separate.</p>
+        <Link className="btn" href={'/quote?service=' + slug(item.title)}>Request this service ↗</Link>
+      </div>
+      {item.note && <p className="muted" style={{marginTop: 18}}>{item.note}</p>}
+    </>
+  );
+}

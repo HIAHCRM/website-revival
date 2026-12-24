@@ -50,3 +50,10 @@ body{font-family:"DM Sans",Arial,sans-serif}h1,h2,h3,.brand{font-family:"Plus Ja
 
 /* Services: two columns, an odd last tile spans the row */
 @media(min-width:601px){.services-grid{grid-template-columns:repeat(2,1fr)}.services-grid>:last-child:nth-child(odd){grid-column:1/-1}}
+.more-services{margin:40px 0 18px}
+.service-group{margin-top:56px;scroll-margin-top:100px}
+.service-jump{max-width:none;margin:0;padding:0;justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.service-jump a{background:#e4f5d8;border-radius:8px;padding:9px 14px;font-size:14px;font-weight:700}
+.price-group{margin:18px 0}
+.price-group td:last-child{white-space:nowrap}
+.includes{columns:auto 280px;list-style:disc;padding-left:22px;line-height:1.9}
