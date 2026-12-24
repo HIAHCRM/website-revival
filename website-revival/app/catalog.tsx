@@ -2,16 +2,15 @@ import Link from 'next/link';
 import data from './data.json';
 import groups from './catalog.json';
 
-export type CatalogItem = {
-  title: string;
-  from: string;
+type Listing = {title: string; short: string; from: string};
+export type CatalogItem = Listing & {
   summary: string;
   prices: string[][];
   copy: string[];
   includes?: string[];
   note?: string;
 };
-type CatalogGroup = {title: string; from: string; summary: string; existing?: string[]; items: CatalogItem[]};
+type CatalogGroup = {title: string; from: string; summary: string; existing?: Listing[]; items: CatalogItem[]};
 
 export const slug = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 export const catalog: CatalogGroup[] = groups;
@@ -24,9 +23,19 @@ const core = data.services.map(([title, price, summary]) => ({
   from: priceLabel(price),
   summary: String(summary),
 }));
-const grouped = catalog.flatMap(g => g.existing ?? []);
+const grouped = catalog.flatMap(g => (g.existing ?? []).map(e => e.title));
 const websites = core.filter(s => !grouped.includes(s.title));
-const groupTiles = (g: CatalogGroup) => [...core.filter(s => g.existing?.includes(s.title)), ...g.items];
+const listings = (g: CatalogGroup): Listing[] => [...(g.existing ?? []), ...g.items];
+const groupTiles = (g: CatalogGroup) => [...core.filter(s => g.existing?.some(e => e.title === s.title)), ...g.items];
+
+/** Footer: every service by its short name, plus the tailored package offer. */
+export const serviceLinks = [
+  ['Website refresh', '/services/website-refresh-redesign'],
+  ['New websites', '/services/new-website-design'],
+  ['Annual website care', '/services/annual-website-care'],
+  ...catalog.flatMap(listings).map(s => [s.short, '/services/' + slug(s.title)]),
+  ['Tailored packages', '/quote?service=package'],
+];
 
 function Tile({href, from, title, summary, cta}: {href: string; from: string; title: string; summary: string; cta: string}) {
   return (
@@ -59,7 +68,7 @@ export function PackageOffer({short = false}: {short?: boolean}) {
   );
 }
 
-/** Home page: the website services, then one tile per service group. */
+/** Home page: the website services, then every other service by name, under its group. */
 export function Services() {
   return (
     <>
@@ -67,9 +76,18 @@ export function Services() {
         {websites.map(s => <Tile key={s.title} {...s} href={'/services/' + slug(s.title)} cta="Explore service" />)}
       </div>
       <h3 className="more-services">More ways to grow your business</h3>
-      <div className="grid services-grid">
+      <div className="service-lists">
         {catalog.map(g => (
-          <Tile key={g.title} from={g.from} title={g.title} summary={g.summary} href={'/services#' + slug(g.title)} cta="See services" />
+          <div className="tile" key={g.title}>
+            <h3><Link href={'/services#' + slug(g.title)}>{g.title}</Link></h3>
+            <ul>
+              {listings(g).map(s => (
+                <li key={s.title}>
+                  <Link href={'/services/' + slug(s.title)}><span>{s.short}</span><b>{s.from}</b></Link>
+                </li>
+              ))}
+            </ul>
+          </div>
         ))}
       </div>
       <PackageOffer short />
