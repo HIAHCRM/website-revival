@@ -70,7 +70,7 @@
   {
     "title": "Professional Business Design",
     "from": "From $29",
-    "summary": "Business cards and email signatures that reflect your brand and business identity.",
+    "summary": "Business cards, email signatures and promotional graphics that reflect your brand and business identity.",
     "items": [
       {
         "title": "Business Card Design",
@@ -87,14 +87,29 @@
         "summary": "A custom-designed signature that gives every email a professional, consistent appearance.",
         "prices": [["Per signature", "$29"], ["Up to 5 staff signatures", "$99"]],
         "copy": ["Give every email you send a professional and consistent appearance with a custom-designed business email signature.", "Your signature can incorporate your business logo, staff name, position, contact information, website links, social media links and relevant business disclaimers. We also provide installation instructions for your supported email platform."]
+      },
+      {
+        "title": "Monthly Promotional Graphic Package",
+        "from": "From $59/month",
+        "summary": "Regularly designed promotional graphics tailored to your brand, products and services.",
+        "prices": [["Essentials: 3 promotional graphics", "$59/month"], ["Professional: 6 promotional graphics", "$99/month"], ["Premium: 12 promotional graphics", "$179/month"], ["Business Plus: 20 promotional graphics", "$269/month"]],
+        "copy": ["Keep your business looking fresh, professional and engaging with regularly designed promotional graphics tailored to your brand, products and services.", "Ideal for social media, website banners, email newsletters, special announcements, seasonal promotions and advertising campaigns.", "All graphics are individually designed to reflect your business identity, brand colours and promotional requirements. Designs are submitted for your approval and supplied in suitable digital formats."]
       }
     ]
   },
   {
-    "title": "Social Media Services",
-    "from": "From $79",
-    "summary": "Complete business page setup for Facebook, Instagram and LinkedIn.",
+    "title": "Social Media & Google Services",
+    "from": "From $59",
+    "summary": "Business profiles and pages for Google, Facebook, Instagram and LinkedIn.",
     "items": [
+      {
+        "title": "Professional Google Business Profile Setup & Optimisation",
+        "from": "From $59",
+        "summary": "Make your business easier to discover on Google Search and Google Maps.",
+        "prices": [["New profile", "$79"], ["Existing profile optimisation", "$59"], ["Ongoing management", "$49/month"]],
+        "copy": ["Make your business easier to discover on Google Search and Google Maps with a professionally established and optimised Google Business Profile (formerly Google My Business).", "We help your business establish a credible online presence, improve local search visibility and make it easier for potential customers to find and contact you."],
+        "includes": ["Google Business Profile setup and verification assistance", "Professionally written, SEO-optimised business description", "Business categories and service listings", "Business hours, contact details and website links", "Uploading business logos, photographs and promotional graphics", "Customer review link and QR code creation", "Ongoing profile updates and promotional posts with monthly management"]
+      },
       {
         "title": "Facebook or Social Media Page Build",
         "from": "From $79",

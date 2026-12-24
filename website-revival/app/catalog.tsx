@@ -39,6 +39,26 @@ function Tile({href, from, title, summary, cta}: {href: string; from: string; ti
   );
 }
 
+/** Tailored multi-service offer, shown after the services. The home page uses the short version. */
+export function PackageOffer({short = false}: {short?: boolean}) {
+  return (
+    <section className="tile feature package-offer">
+      <h2>Multiple Services? Let Us Create an Affordable Package Just for You!</h2>
+      {!short && <p>At Website Revival, we understand that every business is different. Your needs, priorities and budget are unique, and we believe your digital services should reflect that.</p>}
+      <p>If you require multiple services, we would be delighted to prepare an affordable, individually tailored quotation that delivers exceptional value without unnecessary expenses.</p>
+      {!short && (
+        <>
+          <p>Every agreed service, inclusion, delivery frequency, responsibility and associated cost will be clearly detailed in your individual service agreement, ensuring complete transparency and clarity from the outset.</p>
+          <p>Whether you require occasional assistance or comprehensive ongoing management of your business&apos;s online presence, we will work with you to develop a package that suits your specific business needs and budget.</p>
+        </>
+      )}
+      <h3 className="accent">Tailored Services. Transparent Pricing. Affordable Solutions.</h3>
+      {!short && <p>No unnecessary extras. No hidden costs. Just professional services designed around your business.</p>}
+      <Link className="btn" href="/quote?service=package">Request a tailored package ↗</Link>
+    </section>
+  );
+}
+
 /** Home page: the website services, then one tile per service group. */
 export function Services() {
   return (
@@ -52,6 +72,7 @@ export function Services() {
           <Tile key={g.title} from={g.from} title={g.title} summary={g.summary} href={'/services#' + slug(g.title)} cta="See services" />
         ))}
       </div>
+      <PackageOffer short />
     </>
   );
 }
@@ -78,6 +99,7 @@ export function AllServices() {
           </div>
         </section>
       ))}
+      <PackageOffer />
     </>
   );
 }
