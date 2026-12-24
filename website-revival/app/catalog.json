@@ -5,7 +5,7 @@
     "summary": "Blogs, newsletters, email campaigns, product descriptions, profiles, FAQs and case studies.",
     "existing": [
       {"title": "Regular Blogs", "short": "Regular blogs", "from": "$69/month"},
-      {"title": "Content Creation", "short": "Content creation", "from": "From $69/month"}
+      {"title": "Content Creation", "short": "Content creation", "from": "$150 or $69/month"}
     ],
     "items": [
       {
@@ -102,7 +102,7 @@
       },
       {
         "title": "Monthly Promotional Graphic Package",
-        "short": "Monthly graphic packages",
+        "short": "Monthly graphics",
         "from": "From $59/month",
         "summary": "Regularly designed promotional graphics tailored to your brand, products and services.",
         "prices": [["Essentials: 3 promotional graphics", "$59/month"], ["Professional: 6 promotional graphics", "$99/month"], ["Premium: 12 promotional graphics", "$179/month"], ["Business Plus: 20 promotional graphics", "$269/month"]],
